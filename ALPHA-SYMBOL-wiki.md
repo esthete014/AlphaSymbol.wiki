@@ -1,4 +1,4 @@
-# Welcome to the AlphaSymbol wiki!
+
 
 ![logo](https://i.ibb.co/Sxn0LQp/2022-11-26-152512227.png)
 ***
